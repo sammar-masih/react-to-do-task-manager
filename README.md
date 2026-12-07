@@ -1,16 +1,79 @@
-# React + Vite
+# React To-Do Task Manager
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, responsive Task Management application built with React.js and Vite. This application helps users organize daily tasks with powerful task management features, search, filters, statistics, and Dark Mode.
 
-Currently, two official plugins are available:
+## 🚀 Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Coming Soon!
 
-## React Compiler
+## ✨ Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Add Tasks:** Create new tasks easily.
+- **Edit Tasks:** Update existing tasks.
+- **Delete Tasks:** Remove tasks with confirmation.
+- **Complete Tasks:** Mark tasks as completed.
+- **Task Filters:** Filter All, Pending, and Completed tasks.
+- **Search Tasks:** Find tasks quickly by name.
+- **Clear Completed:** Remove all completed tasks with one click.
+- **Statistics Dashboard:** View Total, Pending, and Completed tasks.
+- **Local Storage:** Automatically save tasks in the browser.
+- **Dark Mode:** Switch between Light and Dark themes.
+- **Theme Persistence:** Remember the selected theme after refreshing.
+- **Responsive Design:** Designed for desktop, tablet, and mobile screens.
 
-## Expanding the ESLint configuration
+## 🛠️ Technologies Used
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- Vite
+- Browser Local Storage
+- Git & GitHub
+
+## 💻 Installation & Setup
+
+Follow these steps to run the project locally:
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/sammar-masih/react-task-manager.git
+```
+
+### 2. Navigate to the project folder
+
+```bash
+cd react-task-manager
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the development server
+
+```bash
+npm run dev
+```
+
+Open the local URL shown in your terminal to view the application.
+
+## 📦 Build for Production
+
+```bash
+npm run build
+```
+
+## 👨‍💻 Developer
+
+**Sammar Masih**
+
+- GitHub: https://github.com/sammar-masih
+- Portfolio: https://sammar-portfolio.netlify.app/
+
+## 📄 License
+
+This project is available for learning and portfolio demonstration purposes.
